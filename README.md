@@ -31,7 +31,7 @@
 
 ---
 
-## ◈ 02 / TECHNOLOGY ARSENAL
+## TECHNOLOGY ARSENAL
 
 <div align="center">
 
@@ -69,7 +69,7 @@
 
 ---
 
-## ◈ 04 / DEVELOPER ANALYTICS
+## DEVELOPER ANALYTICS
 
 <div align="center">
 
