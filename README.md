@@ -1,10 +1,12 @@
+<!-- VASHU | ROYAL GOLD EDITION 3.0 -->
+
 <div align="center">
 
 <img width="100%" src="./assets/banner.svg" alt="VASHU — Vishal Sahani"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&duration=3000&pause=1000&color=D4AF37&center=true&vCenter=true&width=650&lines=Engineering+the+Future+with+AI;Turning+Ideas+into+Intelligence;Building+SUNMIX+AI;Imagine.+Engineer.+Evolve."/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&duration=3000&pause=1000&color=D4AF37&center=true&vCenter=true&width=650&lines=Engineering+the+Future+with+AI;Turning+Ideas+into+Intelligence;Building+SUNMIX+AI;Imagine.+Engineer.+Evolve." alt="Developer Introduction"/>
 
 <br/>
 
@@ -21,38 +23,9 @@
 
 ## ◈ 01 / WHO AM I
 
-### Hey, I'm Vishal Sahani — VASHU.
-
-A developer exploring artificial intelligence, Android engineering and next-generation digital experiences.
-
-I enjoy transforming creative ideas into intelligent applications through technology, design and innovation.
-
-<table>
-<tr>
-<td>🧠 <b>PRIMARY FOCUS</b></td>
-<td>Artificial Intelligence</td>
-</tr>
-<tr>
-<td>📱 <b>DEVELOPMENT</b></td>
-<td>Android Applications</td>
-</tr>
-<tr>
-<td>🚀 <b>CURRENT PROJECT</b></td>
-<td>SUNMIX AI</td>
-</tr>
-<tr>
-<td>⚡ <b>INTERESTS</b></td>
-<td>AI, Automation & Software Engineering</td>
-</tr>
-<tr>
-<td>🎯 <b>VISION</b></td>
-<td>Build technology that matters.</td>
-</tr>
-</table>
-
 <div align="center">
 
-**I M A G I N E  •  E N G I N E E R  •  E V O L V E**
+<img width="100%" src="./assets/about.svg" alt="Vishal Sahani — AI and Android Developer, building SUNMIX AI and exploring intelligent automation"/>
 
 </div>
 
@@ -62,14 +35,14 @@ I enjoy transforming creative ideas into intelligent applications through techno
 
 <div align="center">
 
-### LANGUAGES
+### 「 LANGUAGES 」
 
 ![Kotlin](https://img.shields.io/badge/KOTLIN-080808?style=for-the-badge&logo=kotlin&logoColor=D4AF37)
 ![Python](https://img.shields.io/badge/PYTHON-080808?style=for-the-badge&logo=python&logoColor=D4AF37)
 ![HTML](https://img.shields.io/badge/HTML-080808?style=for-the-badge&logo=html5&logoColor=D4AF37)
 ![JavaScript](https://img.shields.io/badge/JAVASCRIPT-080808?style=for-the-badge&logo=javascript&logoColor=D4AF37)
 
-### DEVELOPMENT & TOOLS
+### 「 DEVELOPMENT & TOOLS 」
 
 ![Android](https://img.shields.io/badge/ANDROID-080808?style=for-the-badge&logo=android&logoColor=D4AF37)
 ![Android Studio](https://img.shields.io/badge/ANDROID_STUDIO-080808?style=for-the-badge&logo=androidstudio&logoColor=D4AF37)
@@ -77,7 +50,7 @@ I enjoy transforming creative ideas into intelligent applications through techno
 ![Git](https://img.shields.io/badge/GIT-080808?style=for-the-badge&logo=git&logoColor=D4AF37)
 ![GitHub](https://img.shields.io/badge/GITHUB-080808?style=for-the-badge&logo=github&logoColor=D4AF37)
 
-### AI & CLOUD
+### 「 AI & CLOUD 」
 
 ![Firebase](https://img.shields.io/badge/FIREBASE-080808?style=for-the-badge&logo=firebase&logoColor=D4AF37)
 ![Gemini](https://img.shields.io/badge/GOOGLE_GEMINI-080808?style=for-the-badge&logo=googlegemini&logoColor=D4AF37)
@@ -90,26 +63,31 @@ I enjoy transforming creative ideas into intelligent applications through techno
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:080808,50:B8860B,100:080808&height=150&text=SUNMIX%20AI&fontSize=48&fontColor=FFE6A3&desc=BEYOND%20INTELLIGENCE&descSize=15&descAlignY=75"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:080808,50:B8860B,100:080808&height=150&text=SUNMIX%20AI&fontSize=48&fontColor=FFE6A3&desc=BEYOND%20INTELLIGENCE&descSize=15&descAlignY=75" alt="SUNMIX AI"/>
+
+<br/>
 
 ![Status](https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-D4AF37?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/PLATFORM-ANDROID-080808?style=for-the-badge&logo=android&logoColor=D4AF37)
+![Creator](https://img.shields.io/badge/CREATOR-VISHAL_SAHANI-D4AF37?style=for-the-badge)
 
 An intelligent Android assistant designed to bring artificial intelligence, natural voice conversations and creative experiences together.
 
+### 「 PROJECT VISION 」
+
 </div>
 
-### PROJECT VISION
-
-| Feature | Focus |
+| FEATURE | FOCUS |
 | :--- | :--- |
-| Artificial Intelligence | Intelligent conversations |
-| Natural Voice | Voice interaction |
-| Smart Automation | Everyday assistance |
-| Creative Studios | Digital creativity |
-| Premium Experience | Modern UI and animations |
+| 🧠 Artificial Intelligence | Intelligent conversations |
+| 🎙️ Natural Voice | Voice interaction |
+| ⚡ Smart Automation | Everyday assistance |
+| 🎨 Creative Studios | Digital creativity |
+| 💎 Premium Experience | Modern UI and animations |
 
 <div align="center">
+
+**B E Y O N D  •  I N T E L L I G E N C E**
 
 **CREATED BY VISHAL SAHANI**
 
@@ -121,13 +99,13 @@ An intelligent Android assistant designed to bring artificial intelligence, natu
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=v4shu01&show_icons=true&bg_color=080808&title_color=D4AF37&text_color=FFFFFF&icon_color=D4AF37&border_color=80652C&hide_rank=true" alt="GitHub Stats"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=v4shu01&show_icons=true&bg_color=080808&title_color=D4AF37&text_color=FFFFFF&icon_color=D4AF37&border_color=80652C&hide_rank=true" alt="GitHub Statistics"/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=v4shu01&layout=compact&bg_color=080808&title_color=D4AF37&text_color=FFFFFF&border_color=80652C" alt="Most Used Languages"/>
 
 <br/>
 
-<img width="100%" src="https://streak-stats.demolab.com?user=v4shu01&background=080808&border=80652C&ring=D4AF37&fire=FFD700&currStreakLabel=D4AF37&sideLabels=D4AF37&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="Contribution Streak"/>
+<img width="100%" src="https://streak-stats.demolab.com?user=v4shu01&background=080808&border=80652C&ring=D4AF37&fire=FFD700&currStreakLabel=D4AF37&sideLabels=D4AF37&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Contribution Streak"/>
 
 </div>
 
@@ -164,3 +142,5 @@ An intelligent Android assistant designed to bring artificial intelligence, natu
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:B8860B,100:080808&height=110&section=footer"/>
 
 </div>
+
+<!-- END OF ROYAL GOLD EDITION 3.0 -->
