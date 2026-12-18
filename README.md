@@ -21,7 +21,7 @@
 
 ---
 
-## ◈ 01 / WHO AM I
+## INTRODUCTION
 
 <div align="center">
 
