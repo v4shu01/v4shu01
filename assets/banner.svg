@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+
+  <defs>
+    <radialGradient id="background">
+      <stop offset="0%" stop-color="#302410"/>
+      <stop offset="100%" stop-color="#08090B"/>
+    </radialGradient>
+
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9B741F"/>
+      <stop offset="50%" stop-color="#FFE8A3"/>
+      <stop offset="100%" stop-color="#C99A32"/>
+    </linearGradient>
+
+    <pattern id="grid" width="35" height="35" patternUnits="userSpaceOnUse">
+      <path d="M35 0H0V35" fill="none" stroke="#D4AF37" stroke-opacity=".06"/>
+    </pattern>
+  </defs>
+
+  <rect width="1000" height="300" rx="16" fill="url(#background)"/>
+  <rect width="1000" height="300" rx="16" fill="url(#grid)"/>
+
+  <rect x="10" y="10" width="980" height="280" rx="12" fill="none" stroke="#80652C" stroke-opacity=".6"/>
+
+  <g stroke="#D4AF37" fill="none" opacity=".15">
+    <circle cx="500" cy="145" r="65"/>
+    <circle cx="500" cy="145" r="95"/>
+    <circle cx="500" cy="145" r="125"/>
+    <circle cx="500" cy="145" r="145"/>
+  </g>
+
+  <g stroke="#D4AF37" fill="none" opacity=".3">
+    <ellipse cx="500" cy="145" rx="340" ry="90"/>
+    <ellipse cx="500" cy="145" rx="340" ry="90" transform="rotate(20 500 145)"/>
+    <ellipse cx="500" cy="145" rx="340" ry="90" transform="rotate(-20 500 145)"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 500 145" to="360 500 145" dur="45s" repeatCount="indefinite"/>
+  </g>
+
+  <g stroke="url(#gold)" stroke-width="2" fill="none">
+    <path d="M25 65V25H100"/>
+    <path d="M900 25H975V65"/>
+    <path d="M25 235V275H100"/>
+    <path d="M900 275H975V235"/>
+  </g>
+
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+
+    <text x="500" y="43" font-size="12" letter-spacing="6" fill="#D4AF37">
+      THE DEVELOPER PORTFOLIO
+    </text>
+
+    <text x="500" y="133" font-size="76" font-weight="900" letter-spacing="18" fill="url(#gold)">
+      VASHU
+    </text>
+
+    <text x="500" y="173" font-size="25" font-weight="bold" letter-spacing="7" fill="#F5E6C4">
+      VISHAL SAHANI
+    </text>
+
+    <path d="M340 190H660" stroke="#D4AF37" stroke-opacity=".6"/>
+
+    <text x="500" y="217" font-size="15" letter-spacing="5" fill="#D4AF37">
+      AI • CODE • INNOVATION
+    </text>
+
+    <text x="500" y="260" font-size="11" letter-spacing="4" fill="#B8AA8D">
+      TURNING IDEAS INTO INTELLIGENCE
+    </text>
+
+  </g>
+
+  <circle cx="160" cy="145" r="4" fill="#FFE6A0">
+    <animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <circle cx="840" cy="145" r="4" fill="#FFE6A0">
+    <animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+</svg>
