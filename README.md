@@ -1,4 +1,4 @@
-<!-- VASHU | ROYAL GOLD EDITION 3.0 -->
+<!-- VASHU | ROYAL GOLD EDITION 4.0 -->
 
 <div align="center">
 
@@ -59,37 +59,11 @@
 
 ---
 
-## ◈ 03 / FLAGSHIP PROJECT
+<!-- PREMIUM SUNMIX AI SHOWCASE -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:080808,50:B8860B,100:080808&height=150&text=SUNMIX%20AI&fontSize=48&fontColor=FFE6A3&desc=BEYOND%20INTELLIGENCE&descSize=15&descAlignY=75" alt="SUNMIX AI"/>
-
-<br/>
-
-![Status](https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-D4AF37?style=for-the-badge)
-![Platform](https://img.shields.io/badge/PLATFORM-ANDROID-080808?style=for-the-badge&logo=android&logoColor=D4AF37)
-![Creator](https://img.shields.io/badge/CREATOR-VISHAL_SAHANI-D4AF37?style=for-the-badge)
-
-An intelligent Android assistant designed to bring artificial intelligence, natural voice conversations and creative experiences together.
-
-### 「 PROJECT VISION 」
-
-</div>
-
-| FEATURE | FOCUS |
-| :--- | :--- |
-| 🧠 Artificial Intelligence | Intelligent conversations |
-| 🎙️ Natural Voice | Voice interaction |
-| ⚡ Smart Automation | Everyday assistance |
-| 🎨 Creative Studios | Digital creativity |
-| 💎 Premium Experience | Modern UI and animations |
-
-<div align="center">
-
-**B E Y O N D  •  I N T E L L I G E N C E**
-
-**CREATED BY VISHAL SAHANI**
+<img width="100%" src="./assets/sunmix.svg" alt="SUNMIX AI — Beyond Intelligence | Created by Vishal Sahani"/>
 
 </div>
 
@@ -143,4 +117,4 @@ An intelligent Android assistant designed to bring artificial intelligence, natu
 
 </div>
 
-<!-- END OF ROYAL GOLD EDITION 3.0 -->
+<!-- END OF ROYAL GOLD EDITION 4.0 -->
