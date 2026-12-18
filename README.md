@@ -16,6 +16,7 @@
 
 ```yaml
 Name: Vishal Sahani
+Developer Identity: VASHU
 Username: v4shu01
 Focus: Artificial Intelligence
 Development: Android Applications
@@ -35,6 +36,9 @@ Mission: Build. Innovate. Inspire.
 ![Firebase](https://img.shields.io/badge/FIREBASE-080808?style=for-the-badge&logo=firebase&logoColor=D4AF37)
 ![GitHub](https://img.shields.io/badge/GITHUB-080808?style=for-the-badge&logo=github&logoColor=D4AF37)
 ![VS Code](https://img.shields.io/badge/VS_CODE-080808?style=for-the-badge&logo=visualstudiocode&logoColor=D4AF37)
+![Android Studio](https://img.shields.io/badge/ANDROID_STUDIO-080808?style=for-the-badge&logo=androidstudio&logoColor=D4AF37)
+![Git](https://img.shields.io/badge/GIT-080808?style=for-the-badge&logo=git&logoColor=D4AF37)
+![Gemini](https://img.shields.io/badge/GOOGLE_GEMINI-080808?style=for-the-badge&logo=googlegemini&logoColor=D4AF37)
 
 </div>
 
@@ -48,11 +52,15 @@ Mission: Build. Innovate. Inspire.
 
 ### B E Y O N D  I N T E L L I G E N C E
 
-An intelligent Android assistant combining AI, natural voice conversations and creative tools.
+An intelligent Android assistant combining artificial intelligence, natural voice conversations and creative tools.
 
 ![Status](https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-D4AF37?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/PLATFORM-ANDROID-080808?style=for-the-badge&logo=android)
 ![Creator](https://img.shields.io/badge/CREATED_BY-VISHAL_SAHANI-D4AF37?style=for-the-badge)
+
+### PROJECT VISION
+
+Artificial Intelligence • Natural Voice • Smart Automation • Creative Studios • Premium Experience
 
 </div>
 
@@ -62,11 +70,13 @@ An intelligent Android assistant combining AI, natural voice conversations and c
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=v4shu01&show_icons=true&bg_color=080808&title_color=D4AF37&text_color=FFFFFF&icon_color=D4AF37&border_color=80652C"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=v4shu01&show_icons=true&bg_color=080808&title_color=D4AF37&text_color=FFFFFF&icon_color=D4AF37&border_color=80652C" alt="GitHub Stats"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=v4shu01&layout=compact&bg_color=080808&title_color=D4AF37&text_color=FFFFFF&border_color=80652C"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=v4shu01&layout=compact&bg_color=080808&title_color=D4AF37&text_color=FFFFFF&border_color=80652C" alt="Top Languages"/>
 
-<img width="98%" src="https://streak-stats.demolab.com?user=v4shu01&background=080808&border=80652C&ring=D4AF37&fire=FFD700&currStreakLabel=D4AF37&sideLabels=D4AF37&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
+<br/>
+
+<img width="98%" src="https://streak-stats.demolab.com?user=v4shu01&background=080808&border=80652C&ring=D4AF37&fire=FFD700&currStreakLabel=D4AF37&sideLabels=D4AF37&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak"/>
 
 </div>
 
@@ -74,20 +84,42 @@ An intelligent Android assistant combining AI, natural voice conversations and c
 
 ## 📈 CONTRIBUTION ACTIVITY
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=v4shu01&bg_color=080808&color=D4AF37&line=D4AF37&point=FFFFFF&area=true&hide_border=true"/>
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=v4shu01&bg_color=080808&color=D4AF37&line=D4AF37&point=FFFFFF&area=true&hide_border=true" alt="Contribution Activity"/>
+
+</div>
+
+---
+
+## 🐍 CONTRIBUTION SNAKE
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/v4shu01/v4shu01/output/github-snake.svg" alt="Golden Contribution Snake"/>
+
+</div>
 
 ---
 
 <div align="center">
 
-### CONNECT WITH ME
+## 🌐 CONNECT WITH ME
 
 [![GitHub](https://img.shields.io/badge/VISHAL_SAHANI-080808?style=for-the-badge&logo=github&logoColor=D4AF37)](https://github.com/v4shu01)
 
+<br/>
+
 ### BUILD • INNOVATE • INSPIRE
+
+**Technology is not just about the future. It's about building it.**
+
+<br/>
+
+![VASHU](https://img.shields.io/badge/DEVELOPER-VASHU-D4AF37?style=for-the-badge)
 
 **© 2026 Vishal Sahani**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:B8860B,100:080808&height=100&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:B8860B,100:080808&height=120&section=footer"/>
 
 </div>
