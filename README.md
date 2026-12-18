@@ -85,7 +85,7 @@
 
 ---
 
-## ◈ 05 / CONTRIBUTION MATRIX
+## CONTRIBUTION MATRIX
 
 <div align="center">
 
@@ -95,7 +95,7 @@
 
 ---
 
-## ◈ 06 / CONNECT
+## CONNECT
 
 <div align="center">
 
